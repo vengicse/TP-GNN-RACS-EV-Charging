@@ -1,0 +1,9 @@
+torch>=2.4
+numpy>=1.24
+pandas>=2.0
+scipy>=1.9          # HiGHS LP solver via scipy.optimize.linprog
+lightgbm>=4.0
+scikit-learn>=1.3
+holidays>=0.40
+matplotlib>=3.7
+acnportal>=0.3      # EVSE network models (caltech_acn, jpl_acn)
